@@ -1,1 +1,1 @@
-EAH 2020 Egillari03@gmail.com tækniskólinn
+#EAH 2020 Egillari03@gmail.com tækniskólinn
